@@ -41,11 +41,11 @@ mvn site
 
 ## Organización del trabajo
 
-| Paso | Pareja responsable |
-| --- | --- |
-| Implementación del programa | Pendiente |
-| Diseño de casos de prueba | Pendiente |
-| Implementación de pruebas JUnit | Pendiente |
+| Paso | Pareja responsable | Componentes |
+| --- | --- | --- |
+| Implementación del programa | Pareja 3 | Rodrigo Nieto de la Mata y Javier Sánchez-Bermejo Raez |
+| Diseño de casos de prueba | Pareja 1 | Álvaro García Alonso y Carlos González Navarro |
+| Implementación de pruebas JUnit | Pareja 2 | Miguel Ángel Molina Soto e Iván Mozos Cabañas |
 
 Usar una rama específica para el programa (por ejemplo, `develop`) y una rama `hotfix` en la fase de implementación de pruebas, conforme al enunciado. Identificar a la pareja responsable de cada paso.
 
@@ -56,4 +56,4 @@ Usar una rama específica para el programa (por ejemplo, `develop`) y una rama `
 - [Decisiones](DECISIONS.md).
 - [Repositorio principal del equipo](https://github.com/ivanmc28/ISO26-ISO2-3C1.01).
 
-Pendiente: asignar las parejas, compartir con el equipo y el profesor, y crear/enlazar las wikis y la sección «Parte Testing» del repositorio principal.
+Pendiente: compartir con el equipo y el profesor, y crear/enlazar las wikis y la sección «Parte Testing» del repositorio principal.
