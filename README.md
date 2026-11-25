@@ -14,7 +14,6 @@ Base del segundo trabajo teórico y de las prácticas de testing. La implementac
 ```text
 pom.xml
 README.md
-DECISIONS.md
 .gitignore
 docs/
     enunciado.pdf
@@ -53,7 +52,6 @@ Usar una rama específica para el programa (por ejemplo, `develop`) y una rama `
 
 - [Enunciado](docs/enunciado.pdf).
 - [Entregables pendientes](docs/README.md).
-- [Decisiones](DECISIONS.md).
 - [Repositorio principal del equipo](https://github.com/ivanmc28/ISO26-ISO2-3C1.01).
 
 Pendiente: asignar las parejas, compartir con el equipo y el profesor, y crear/enlazar las wikis y la sección «Parte Testing» del repositorio principal.
