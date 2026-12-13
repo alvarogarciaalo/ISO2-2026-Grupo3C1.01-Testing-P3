@@ -2,24 +2,7 @@ package riego;
 
 import java.time.LocalTime;
 
-/**
- * Genera la recomendación de riego de un invernadero a partir de la humedad
- * del suelo, la temperatura, la previsión de lluvia y la hora local.
- *
- * <p>La clase no tiene estado ni depende de ninguna interfaz de usuario, por lo
- * que puede probarse directamente.</p>
- *
- * <p>Las reglas se evalúan en este orden y se devuelve la primera que se cumple:</p>
- * <ol>
- *   <li>Drenaje de emergencia: humedad &gt; 60 y temperatura &lt; 5.</li>
- *   <li>Riego crítico: en franja de máxima insolación y humedad &lt; 10.</li>
- *   <li>No regar: humedad &lt; 40 y previsión de lluvia.</li>
- *   <li>No regar: temperatura &lt;= 25, o previsión de lluvia, o humedad &gt; 40.</li>
- *   <li>Posponer riego: en franja de máxima insolación.</li>
- *   <li>Riego intenso: humedad &lt; 20.</li>
- *   <li>Riego ligero: en cualquier otro caso.</li>
- * </ol>
- */
+
 public class RecomendadorRiego {
 
     /** Inicio de la franja de máxima insolación (incluido). */
