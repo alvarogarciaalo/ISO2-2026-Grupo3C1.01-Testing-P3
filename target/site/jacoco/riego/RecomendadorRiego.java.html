@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>RecomendadorRiego.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2-2026-Grupo3C1.01-Testing-P3</a> &gt; <a href="index.source.html" class="el_package">riego</a> &gt; <span class="el_source">RecomendadorRiego.java</span></div><h1>RecomendadorRiego.java</h1><pre class="source lang-java linenums">package riego;
+
+import java.time.LocalTime;
+
+
+<span class="fc" id="L6">public class RecomendadorRiego {</span>
+
+    /** Inicio de la franja de máxima insolación (incluido). */
+<span class="fc" id="L9">    static final LocalTime INICIO_FRANJA = LocalTime.of(12, 0);</span>
+
+    /** Fin de la franja de máxima insolación (excluido). */
+<span class="fc" id="L12">    static final LocalTime FIN_FRANJA = LocalTime.of(16, 0);</span>
+
+    /**
+     * Calcula la recomendación de riego.
+     *
+     * @param humedad         humedad del suelo en porcentaje, entre 0 y 100
+     * @param temperatura     temperatura ambiente en grados centígrados
+     * @param previsionLluvia {@code true} si se espera lluvia en las próximas 24 horas
+     * @param hora            hora local (no nula)
+     * @return la recomendación de riego
+     */
+    public RecomendacionRiego recomendarRiego(double humedad, double temperatura,
+                                              boolean previsionLluvia, LocalTime hora) {
+<span class="fc bfc" id="L25" title="All 4 branches covered.">        if (humedad &gt; 60 &amp;&amp; temperatura &lt; 5) {</span>
+<span class="fc" id="L26">            return RecomendacionRiego.DRENAJE_DE_EMERGENCIA;</span>
+        }
+
+<span class="fc" id="L29">        boolean enFranja = esFranjaMaximaInsolacion(hora);</span>
+
+<span class="fc bfc" id="L31" title="All 4 branches covered.">        if (enFranja &amp;&amp; humedad &lt; 10) {</span>
+<span class="fc" id="L32">            return RecomendacionRiego.RIEGO_CRITICO;</span>
+        }
+
+<span class="fc bfc" id="L35" title="All 4 branches covered.">        if (humedad &lt; 40 &amp;&amp; previsionLluvia) {</span>
+<span class="fc" id="L36">            return RecomendacionRiego.NO_REGAR;</span>
+        }
+
+<span class="fc bfc" id="L39" title="All 6 branches covered.">        if (temperatura &lt;= 25 || previsionLluvia || humedad &gt; 40) {</span>
+<span class="fc" id="L40">            return RecomendacionRiego.NO_REGAR;</span>
+        }
+
+<span class="fc bfc" id="L43" title="All 2 branches covered.">        if (enFranja) {</span>
+<span class="fc" id="L44">            return RecomendacionRiego.POSPONER_RIEGO;</span>
+        }
+
+<span class="fc bfc" id="L47" title="All 2 branches covered.">        if (humedad &lt; 20) {</span>
+<span class="fc" id="L48">            return RecomendacionRiego.RIEGO_INTENSO;</span>
+        }
+
+<span class="fc" id="L51">        return RecomendacionRiego.RIEGO_LIGERO;</span>
+    }
+
+    /**
+     * Indica si la hora está en la franja de máxima insolación, es decir,
+     * si 12:00 &amp;lt;= hora &amp;lt; 16:00.
+     */
+    private boolean esFranjaMaximaInsolacion(LocalTime hora) {
+<span class="fc bfc" id="L59" title="All 4 branches covered.">        return !hora.isBefore(INICIO_FRANJA) &amp;&amp; hora.isBefore(FIN_FRANJA);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

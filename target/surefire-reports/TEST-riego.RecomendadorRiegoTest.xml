@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="riego.RecomendadorRiegoTest" time="0.446" tests="171" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Iván\Desktop\ProyectosClaude\ISO2-2026-Grupo3C1.01-Testing-P3\target\test-classes;C:\Users\Iván\Desktop\ProyectosClaude\ISO2-2026-Grupo3C1.01-Testing-P3\target\classes;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter\6.1.3\junit-jupiter-6.1.3.jar;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\Iván\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Iván\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\Iván\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Iván\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.1.3\junit-jupiter-params-6.1.3.jar;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\Iván\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Iván\AppData\Local\Temp\surefire15787299969778884570\surefirebooter-20261215195018680_3.jar C:\Users\Iván\AppData\Local\Temp\surefire15787299969778884570 2026-12-15T19-50-18_586-jvmRun1 surefire-20261215195018680_1tmp surefire_0-20261215195018680_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Iván\Desktop\ProyectosClaude\ISO2-2026-Grupo3C1.01-Testing-P3\target\test-classes;C:\Users\Iván\Desktop\ProyectosClaude\ISO2-2026-Grupo3C1.01-Testing-P3\target\classes;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter\6.1.3\junit-jupiter-6.1.3.jar;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\Iván\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Iván\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\Iván\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Iván\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.1.3\junit-jupiter-params-6.1.3.jar;C:\Users\Iván\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\Iván\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Iván"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Iván\Desktop\ProyectosClaude\ISO2-2026-Grupo3C1.01-Testing-P3"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Iván\AppData\Local\Temp\surefire15787299969778884570\surefirebooter-20261215195018680_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.13.1+2-LTS"/>
+    <property name="user.name" value="Iván"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.13.1+2"/>
+    <property name="localRepository" value="C:\Users\Iván\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\IVN~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.13.1"/>
+    <property name="user.dir" value="C:\Users\Iván\Desktop\ProyectosClaude\ISO2-2026-Grupo3C1.01-Testing-P3"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\Iván\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\Iván\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Autofirma\Autofirma;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\GitHub CLI;C:\Program Files\Tailscale;C:\Users\Iván\.npm-global;C:\Users\Iván\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\Iván\AppData\Local\Programs\Python\Python312;C:\Users\Iván\AppData\Local\Programs\Python\Launcher;C:\Users\Iván\AppData\Local\Programs\Eclipse Adoptium\jdk-21.0.8.9-hotspot\bin;C:\Users\Iván\AppData\Local\Microsoft\WindowsApps;C:\Users\Iván\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Iván\AppData\Local\spicetify;C:\Users\Iván\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin;C:\Users\Iván\AppData\Roaming\npm;C:\Users\Iván\tools\apache-maven-3.10.3\bin;C:\Users\Iván\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin;C:\Users\Iván\AppData\Local\Microsoft\WinGet\Packages\oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe\poppler-26.09.0\Library\bin;C:\Users\Iván\AppData\Local\Programs\Python\Python312;C:\Program Files\nodejs;C:\Program Files\Git\mingw64\bin;C:\Program Files\GitHub CLI;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.13.1+2-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="limiteHumedad40" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.047"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[1]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.031"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[2]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[3]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[4]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[5]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.016"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[6]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[7]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[8]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[9]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[10]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.015"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[11]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[12]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="eachUse(String, double, double, boolean, String, String)[13]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[1]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[2]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[3]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[4]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[5]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[6]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="decisiones(String, double, double, boolean, String, String)[7]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="horaNula" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.015"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[1]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[2]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[3]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[4]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[5]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[6]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[7]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[8]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[9]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[10]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[11]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[12]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[13]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[14]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="mcdc(String, double, double, boolean, String, String)[15]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="limiteInicioFranja" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[1]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[2]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[3]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[4]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[5]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[6]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[7]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[8]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[9]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[10]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[11]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[12]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[13]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[14]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[15]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[16]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[17]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[18]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[19]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[20]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[21]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[22]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[23]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[24]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[25]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[26]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[27]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[28]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[29]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[30]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[31]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[32]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[33]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[34]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[35]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[36]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[37]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[38]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.016"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[39]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[40]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[41]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[42]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[43]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[44]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[45]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[46]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[47]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[48]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[49]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[50]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[51]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[52]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[53]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[54]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[55]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[56]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[57]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[58]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[59]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[60]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.016"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[61]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[62]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[63]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[64]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[65]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[66]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[67]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[68]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[69]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[70]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[71]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[72]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[73]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[74]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[75]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[76]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[77]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[78]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[79]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[80]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[81]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[82]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[83]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[84]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[85]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[86]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[87]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[88]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[89]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[90]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.016"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[91]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[92]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[93]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[94]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[95]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[96]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[97]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[98]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[99]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[100]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[101]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[102]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[103]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[104]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[105]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[106]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.016"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[107]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[108]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[109]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[110]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[111]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[112]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[113]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[114]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[115]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[116]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[117]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[118]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[119]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[120]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[121]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[122]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[123]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[124]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[125]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[126]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[127]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[128]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[129]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="pairwise(String, double, double, boolean, String, String)[130]" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="limiteTemperatura25" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="limiteDrenaje" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+  <testcase name="limiteFinFranja" classname="RecomendadorRiego: pruebas de caja negra y caja blanca" time="0.0"/>
+</testsuite>
