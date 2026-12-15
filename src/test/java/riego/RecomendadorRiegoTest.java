@@ -20,36 +20,52 @@ class RecomendadorRiegoTest {
                 recomendador.recomendarRiego(humedad, temperatura, lluvia, LocalTime.parse(hora)));
     }
 
+    /**
+     * Comprueba un caso del documento del Paso 2. La hora puede ser «null» y el
+     * resultado esperado puede ser «NullPointerException», como en las tablas del documento.
+     */
+    private void comprobarCaso(double humedad, double temperatura, boolean lluvia,
+                               String hora, String esperado) {
+        LocalTime instante = "null".equals(hora) ? null : LocalTime.parse(hora);
+        if ("NullPointerException".equals(esperado)) {
+            assertThrows(NullPointerException.class,
+                    () -> recomendador.recomendarRiego(humedad, temperatura, lluvia, instante));
+        } else {
+            assertEquals(RecomendacionRiego.valueOf(esperado),
+                    recomendador.recomendarRiego(humedad, temperatura, lluvia, instante));
+        }
+    }
+
     @ParameterizedTest(name = "{0}: h={1}, t={2}, lluvia={3}, {4} -> {5}")
     @CsvFileSource(resources = "/riego/pairwise.csv", numLinesToSkip = 1)
-    @DisplayName("Pairwise: los 99 casos cubren todos los pares de valores")
+    @DisplayName("Pairwise: los 130 casos PW-1 a PW-130 del documento")
     void pairwise(String caso, double humedad, double temperatura, boolean lluvia,
-                  String hora, RecomendacionRiego esperado) {
-        comprobar(humedad, temperatura, lluvia, hora, esperado);
+                  String hora, String esperado) {
+        comprobarCaso(humedad, temperatura, lluvia, hora, esperado);
     }
 
     @ParameterizedTest(name = "{0}: h={1}, t={2}, lluvia={3}, {4} -> {5}")
     @CsvFileSource(resources = "/riego/each-use.csv", numLinesToSkip = 1)
-    @DisplayName("Each use: cada valor se usa al menos una vez")
+    @DisplayName("Each use: los 13 casos EU-1 a EU-13 del documento")
     void eachUse(String caso, double humedad, double temperatura, boolean lluvia,
-                 String hora, RecomendacionRiego esperado) {
-        comprobar(humedad, temperatura, lluvia, hora, esperado);
+                 String hora, String esperado) {
+        comprobarCaso(humedad, temperatura, lluvia, hora, esperado);
     }
 
     @ParameterizedTest(name = "{0}: h={1}, t={2}, lluvia={3}, {4} -> {5}")
     @CsvFileSource(resources = "/riego/decisiones.csv", numLinesToSkip = 1)
-    @DisplayName("Cobertura de decisiones")
+    @DisplayName("Cobertura de decisiones: los 7 casos DC1 a DC7 del documento")
     void decisiones(String caso, double humedad, double temperatura, boolean lluvia,
-                    String hora, RecomendacionRiego esperado) {
-        comprobar(humedad, temperatura, lluvia, hora, esperado);
+                    String hora, String esperado) {
+        comprobarCaso(humedad, temperatura, lluvia, hora, esperado);
     }
 
     @ParameterizedTest(name = "{0}: h={1}, t={2}, lluvia={3}, {4} -> {5}")
     @CsvFileSource(resources = "/riego/mcdc.csv", numLinesToSkip = 1)
-    @DisplayName("Cobertura MC/DC")
+    @DisplayName("Cobertura MC/DC: los 15 casos del conjunto consolidado del documento")
     void mcdc(String caso, double humedad, double temperatura, boolean lluvia,
-              String hora, RecomendacionRiego esperado) {
-        comprobar(humedad, temperatura, lluvia, hora, esperado);
+              String hora, String esperado) {
+        comprobarCaso(humedad, temperatura, lluvia, hora, esperado);
     }
 
     @Test
